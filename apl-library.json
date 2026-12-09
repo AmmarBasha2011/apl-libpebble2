@@ -1,20 +1,20 @@
 {
-  "name": "libpebble2",
-  "package": "libpebble2",
-  "version": "1.0.0",
-  "title": "مكتبة libpebble2 — مكتبة libpebble2 للغة APL للغة APL",
-  "description": "مكتبة libpebble2 للغة APL. كلمات عربية للغة APL تلف حزمة libpebble2.",
-  "entry": "libpebble2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "libpebble2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "libpebble2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-libpebble2"
+ "name": "libpebble2",
+ "package": "libpebble2",
+ "version": "1.0.0",
+ "title": "مكتبة libpebble2 للغة APL",
+ "description": "مكتبة libpebble2 للغة APL. كلمات عربية للغة APL تلف حزمة libpebble2.",
+ "entry": "libpebble2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "libpebble2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "libpebble2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-libpebble2"
 }
